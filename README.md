@@ -13,15 +13,6 @@ All materials are provided for independent verification by security researchers,
 
 ---
 
-## Five Core Questions Examined
-
-1. Why payouts and withdrawals were disabled or affected in June 2026.
-2. What on-chain transaction history reveals about `$GNS` and vault fund movements.
-3. How vulnerability report #80134 was handled and what subsequent code changes show.
-4. What happened to the Gains Network bug bounty program on Immunefi and the SLA mediation process.
-5. Whether the governance timeline and lack of public disclosure during the June 2026 vote raise regulatory questions.
-
----
 
 ## Direct Wayback Machine Archives (`web.archive.org`)
 
